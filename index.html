@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Miniver&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome (fixed version) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- Favicon -->
+  <link rel="icon" href="https://img.icons8.com/?size=100&id=B9KthcApBrrK&format=png&color=000000" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="index.css">
+
+  <title>Pharmacy Aton</title>
+</head>
+<body>
+  <!-- Navbar Section -->
+  <header>
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container-fluid">
+    <!-- Left: Logo -->
+    <a class="navbar-brand" href="#">
+      <img src="photo/sign-emergency-code-sos_24_icon-icons.com_57215.ico" alt="Pharmacy logo" width="30" height="24" class="d-inline-block align-text-top">
+      ATON PHARMACY
+    </a>
+
+    <!-- Toggler (mobile) -->
+    <button class="navbar-toggler" type="button"  data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" ></span>
+    </button>
+
+    <!-- Center: Nav links -->
+    <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+      <ul class="navbar-nav mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link " href="#Home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#About">About</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#Broduct">Broduct</a></li>
+            <li><a class="dropdown-item" href="#Offer">Offer</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#Something else">Something else</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link " href="Contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link " href="Testimonials">Testimonials</a></li>
+      </ul>
+    </div>
+
+    <!-- Right: Search -->
+    <form class="d-flex ms-auto" role="search">
+      <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+      <button class="btn btn-outline-success" type="submit">Search</button>
+    </form>
+  </div>
+</nav>
+
+  </header>
+
+  <!--Home section-->
+  <section class="section-Home" id="home">
+    <div class="home">
+        <h1 class="title">Welcome to Aton Pharmacy </h1>
+        <h4 class="sup-title">We are Hear For you</h4>
+        <p>At <span class="gradient-text">Aton Pharmacy</span>,We Care About Your Health and Well-being Our Mission Is To Provide Trusted, Medications, Expert Advice and Exceptional Service - Helping you live a Healthier, Happier Life . </p>
+        <button type="button" class="btn btn-primary"
+        style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
+  Join Us
+</button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+<section id="about" class="section-about">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- Image -->
+      <div class="col-md-6 text-center mb-4 mb-md-0">
+        <img src="photo/pexels-ivan-samkov-9629685.jpg" alt="Pharmacy Team" class="about-img img-fluid rounded-4 shadow">
+      </div>
+
+      <!-- Text -->
+      <div class="col-md-6">
+        <h2 class="about-title">About <span class="gradient-text">Aton Pharmacy</span></h2>
+        <p class="about-desc">
+          Since our founding, <strong>Aton Pharmacy</strong> has been committed to providing high-quality medications, trusted health advice, and exceptional customer service.  
+          We believe every person deserves care, attention, and the right guidance toward a healthier life.
+        </p>
+
+        <ul class="about-list">
+          <li><i class="fa-solid fa-capsules me-2 text-light"></i> Wide range of medications & vitamins</li>
+          <li><i class="fa-solid fa-hand-holding-medical me-2 text-light"></i> Personalized pharmaceutical care</li>
+          <li><i class="fa-solid fa-truck-medical me-2 text-light"></i> Home delivery & consultation</li>
+        </ul>
+
+        <a href="#" class="btn btn-outline-light mt-3">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!--product section-->
+
+<!-- Products Section -->
+<section id="products" class="section-products">
+  <div class="container text-center">
+    <h2 class="section-title">Our <span class="gradient-text">Products</span></h2>
+    <p class="section-subtitle">High-quality medicines and health essentials at your convenience.</p>
+
+    <div class="row mt-5">
+      <!-- Product 1 -->
+      <div class="col-md-4 mb-4">
+        <div class="product-card">
+          <img src="photo/pexels-artempodrez-5878518.jpg" alt="Pain Relief Tablets" class="product-img">
+          <h5 class="product-name">Pain Relief Tablets</h5>
+          <p class="product-desc">Fast-acting tablets for effective pain .</p>
+          <span class="product-price">$12.99</span>
+          <button class="btn btn-outline-primary mt-2">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-md-4 mb-4">
+        <div class="product-card">
+          <img src="photo/pexels-artempodrez-5878518.jpg" alt="Vitamin C Supplements" class="product-img">
+          <h5 class="product-name">Vitamin C Supplements</h5>
+          <p class="product-desc">Boost your immune system naturally.</p>
+          <span class="product-price">$20.35</span>
+          <button class="btn btn-outline-primary mt-2">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-md-4 mb-4">
+        <div class="product-card">
+          <img src="photo/pexels-artempodrez-5878518.jpg" alt="Skincare Cream" class="product-img">
+          <h5 class="product-name">Hydrating Skincare Cream</h5>
+          <p class="product-desc">Smooth and protect your skin all day long.</p>
+          <span class="product-price">$15.50</span>
+          <button class="btn btn-outline-primary mt-2">Add to Cart</button>
+        </div>
+      </div>
+      <!-- product4-->
+        <div class="col-md-4 mb-4">
+        <div class="product-card">
+          <img src="photo/pexels-artempodrez-5878518.jpg" alt="Vitamin C Supplements" class="product-img">
+          <h5 class="product-name">Vitamin C Supplements</h5>
+          <p class="product-desc">Boost your immune system naturally.</p>
+          <span class="product-price">$9.99</span>
+          <button class="btn btn-outline-primary mt-2">Add to Cart</button>
+        </div>
+      </div>
+      <!--product5-->
+       <div class="col-md-4 mb-4">
+        <div class="product-card">
+          <img src="photo/pexels-artempodrez-5878518.jpg" alt="Vitamin C Supplements" class="product-img">
+          <h5 class="product-name">Vitamin C Supplements</h5>
+          <p class="product-desc">Boost your immune system naturally.</p>
+          <span class="product-price">$16.99</span>
+          <button class="btn btn-outline-primary mt-2">Add to Cart</button>
+        </div>
+      </div>
+      <!--product6-->
+       <div class="col-md-4 mb-4">
+        <div class="product-card">
+          <img src="photo/pexels-artempodrez-5878518.jpg" alt="Vitamin C Supplements" class="product-img">
+          <h5 class="product-name">Vitamin C Supplements</h5>
+          <p class="product-desc">Boost your immune system naturally.</p>
+          <span class="product-price">$32.40</span>
+          <button class="btn btn-outline-primary mt-2">Add to Cart</button>
+        </div>
+      </div>
+      <!--product7-->
+       <div class="col-md-4 mb-4">
+        <div class="product-card">
+          <img src="photo/pexels-artempodrez-5878518.jpg" alt="Vitamin C Supplements" class="product-img">
+          <h5 class="product-name">Vitamin C Supplements</h5>
+          <p class="product-desc">Boost your immune system naturally.</p>
+          <span class="product-price">$13.87</span>
+          <button class="btn btn-outline-primary mt-2">Add to Cart</button>
+        </div>
+      </div>
+      <!--product8-->
+       <div class="col-md-4 mb-4">
+        <div class="product-card">
+          <img src="photo/pexels-artempodrez-5878518.jpg" alt="Vitamin C Supplements" class="product-img">
+          <h5 class="product-name">Vitamin C Supplements</h5>
+          <p class="product-desc">Boost your immune system naturally.</p>
+          <span class="product-price">$25.99</span>
+          <button class="btn btn-outline-primary mt-2">Add to Cart</button>
+        </div>
+      </div>
+      <!--product9-->
+       <div class="col-md-4 mb-4">
+        <div class="product-card">
+          <img src="photo/pexels-artempodrez-5878518.jpg" alt="Vitamin C Supplements" class="product-img">
+          <h5 class="product-name">Vitamin C Supplements</h5>
+          <p class="product-desc">Boost your immune system naturally.</p>
+          <span class="product-price">$43.70</span>
+          <button class="btn btn-outline-primary mt-2">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Offer Section -->
+
+  <!-- Offers Section -->
+<section id="offers" class="section-offers">
+  <div class="container text-center">
+    <h2 class="section-title">Special <span class="gradient-text">Offers</span></h2>
+    <p class="section-subtitle">Save more while taking care of your health. Limited-time discounts just for you!</p>
+
+    <div class="row mt-5">
+      <!-- Offer 1 -->
+      <div class="col-md-4 mb-4">
+        <div class="offer-card">
+          <img src="photo/pexels-artempodrez-5878518.jpg" alt="Vitamin Pack Offer" class="offer-img">
+          <div class="offer-content">
+            <h5 class="offer-title">Vitamin C Combo Pack</h5>
+            <p class="offer-desc">Buy 2 get 1 free on all Vitamin C supplements!</p>
+            <span class="offer-badge">-30%</span>
+            <button class="btn btn-light mt-2">Shop Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer 2 -->
+      <div class="col-md-4 mb-4">
+        <div class="offer-card">
+          <img src="photo/pexels-artempodrez-5878518.jpg" alt="Skincare Offer" class="offer-img">
+          <div class="offer-content">
+            <h5 class="offer-title">Skincare Essentials</h5>
+            <p class="offer-desc">Get up to 25% off on all skincare products this week.</p>
+            <span class="offer-badge">-25%</span>
+            <button class="btn btn-light mt-2">Claim Offer</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer 3 -->
+      <div class="col-md-4 mb-4">
+        <div class="offer-card">
+          <img src="photo/pexels-artempodrez-5878518.jpg" alt="Immunity Booster Offer" class="offer-img">
+          <div class="offer-content">
+            <h5 class="offer-title">Immunity Booster Pack</h5>
+            <p class="offer-desc">Healthy savings: 20% off immunity booster kits!</p>
+            <span class="offer-badge">-20%</span>
+            <button class="btn btn-light mt-2">Grab Deal</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--Somthing else-->
+
+<section id="health-tips" class="section-tips">
+  <div class="container text-center">
+    <h2 class="section-title">Health <span class="gradient-text">Tips</span></h2>
+    <p class="section-subtitle">Stay informed with professional advice from our pharmacists.</p>
+
+    <div class="row mt-5">
+      <div class="col-md-4">
+        <div class="tip-card">
+          <i class="fa-solid fa-heart-pulse tip-icon"></i>
+          <h5 class="tip-title">Stay Hydrated</h5>
+          <p class="tip-desc">Drinking enough water helps your body maintain balance and flush out toxins.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="tip-card">
+          <i class="fa-solid fa-capsules tip-icon"></i>
+          <h5 class="tip-title">Take Medicines on Time</h5>
+          <p class="tip-desc">Follow your prescription schedule strictly for best results.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="tip-card">
+          <i class="fa-solid fa-apple-whole tip-icon"></i>
+          <h5 class="tip-title">Eat a Balanced Diet</h5>
+          <p class="tip-desc">Include fruits, vegetables, and whole grains to stay healthy.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--contact-->
+<!-- Contact Section -->
+<section id="contact" class="section-contact">
+  <div class="container">
+    <h2 class="text-center mb-4">Get in <span class="gradient-text">Touch</span></h2>
+    <p class="text-center mb-5">We’re here to answer your questions and provide expert assistance. Reach out anytime!</p>
+
+    <div class="row">
+      <!-- Contact Info -->
+      <div class="col-md-5">
+        <div class="contact-info">
+          <h5><i class="fa-solid fa-location-dot me-2"></i> Address</h5>
+          <p>123 Main Street, Downtown, Cityville</p>
+
+          <h5><i class="fa-solid fa-phone me-2"></i> Phone</h5>
+          <p>+1 234 567 890</p>
+
+          <h5><i class="fa-solid fa-envelope me-2"></i> Email</h5>
+          <p>info@atonpharmacy.com</p>
+
+          <h5><i class="fa-solid fa-clock me-2"></i> Working Hours</h5>
+          <p>Mon - Fri: 8am - 8pm <br> Sat - Sun: 9am - 6pm</p>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-md-7">
+        <form class="contact-form">
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Your Name" required>
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Your Email" required>
+          </div>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Subject" required>
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Optional: Google Map -->
+    <div class="map-container mt-5">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.017447975254!2d-122.41941568468108!3d37.77492977975945!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808c2c0a4f07%3A0x123456789abcdef!2sPharmacy!5e0!3m2!1sen!2sus!4v1617667700000!5m2!1sen!2sus" 
+        width="100%" 
+        height="300" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy">
+      </iframe>
+    </div>
+  </div>
+</section>
+<!--testimonial-->
+<!-- Testimonials Section -->
+<section id="testimonials" class="section-testimonials">
+  <div class="container">
+    <h2 class="text-center mb-5">What Our <span class="gradient-text">Customers Say</span></h2>
+
+    <!-- Swiper Container -->
+    <div class="swiper testimonial-swiper">
+      <div class="swiper-wrapper">
+        <!-- Testimonial 1 -->
+        <div class="swiper-slide">
+          <div class="testimonial-card">
+            <p class="testimonial-text">
+              “Aton Pharmacy always provides excellent service! The staff are friendly and professional — I trust them completely with my health needs.”
+            </p>
+            <div class="testimonial-author">
+              <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Customer photo">
+              <div>
+                <h5>Sarah Johnson</h5>
+                <p>Regular Customer</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="swiper-slide">
+          <div class="testimonial-card">
+            <p class="testimonial-text">
+              “Their pharmacists give great advice and always go the extra mile to help. I love the personalized care I get here.”
+            </p>
+            <div class="testimonial-author">
+              <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Customer photo">
+              <div>
+                <h5>Michael Brown</h5>
+                <p>Long-time Patient</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="swiper-slide">
+          <div class="testimonial-card">
+            <p class="testimonial-text">
+              “Fast prescription service and amazing offers. Aton Pharmacy truly cares about the community!”
+            </p>
+            <div class="testimonial-author">
+              <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Customer photo">
+              <div>
+                <h5>Emily Davis</h5>
+                <p>Local Resident</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Swiper Pagination & Navigation -->
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer Section ===== -->
+<footer class="footer">
+  <div class="container footer-container">
+    <div class="row gy-4">
+      <!-- Column 1: Logo & About -->
+      <div class="col-md-4">
+        <div class="footer-brand">
+          <img src="photo/sign-emergency-code-sos_24_icon-icons.com_57215.ico" alt="Aton Pharmacy Logo" width="40" class="me-2">
+          <h4>Aton Pharmacy</h4>
+        </div>
+        <p class="footer-desc">
+          Your trusted partner in health. We provide reliable medicines, expert advice, and care that makes a difference in your well-being.
+        </p>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="col-md-4">
+        <h5 class="footer-title">Quick Links</h5>
+        <ul class="footer-links">
+          <li><a href="#home"><i class="fa-solid fa-house me-2"></i>Home</a></li>
+          <li><a href="#about"><i class="fa-solid fa-circle-info me-2"></i>About</a></li>
+          <li><a href="#products"><i class="fa-solid fa-capsules me-2"></i>Products</a></li>
+          <li><a href="#offers"><i class="fa-solid fa-gift me-2"></i>Offers</a></li>
+          <li><a href="#contact"><i class="fa-solid fa-envelope me-2"></i>Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Contact Info -->
+      <div class="col-md-4">
+        <h5 class="footer-title">Contact Us</h5>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot me-2"></i>123 Main Street, Cairo, Egypt</li>
+          <li><i class="fa-solid fa-phone me-2"></i>+20 123 456 789</li>
+          <li><i class="fa-solid fa-envelope me-2"></i>info@atonpharmacy.com</li>
+        </ul>
+        <div class="footer-social mt-3">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    <p>© 2025 <span class="gradient-text">Aton Pharmacy</span>. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  
+  <script src="index.js"></script>
+</body>
+</html>
